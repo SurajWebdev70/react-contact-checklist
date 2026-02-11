@@ -1,5 +1,5 @@
 # Contact Tasks – React + Vite
-# live Project Link : https://suraj-to-do-app.vercel.app/
+# Vercel Deploy live Project Link : https://suraj-to-do-app.vercel.app/
 A compact contact-first todo app built with React 19 and Vite 7. Add tasks with name, email, phone, address, and an optional note; track completion, and manage the list with instant feedback.
 
 ## Features
